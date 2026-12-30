@@ -32,3 +32,8 @@ story.querySelectorAll('input').forEach((x,i)=>x.value=get(i,''))
 last={c,y};resize(0);track()
 }
 document.onkeydown=e=>{if(!pop.open&&e.key==='Escape')home()}
+pop.addEventListener('click',event=>{
+ if(event.target!==pop)return
+ const r=pop.getBoundingClientRect()
+ if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)pop.close()
+})
