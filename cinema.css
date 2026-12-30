@@ -27,6 +27,3 @@ body:not(.still) dialog[open],body:not(.still) .hero>div{animation:enter .55s ea
 body.still .portrait :is(b,em),body.still .portrait:after{display:none}
 body.still .portrait{transition:none;transform:none}
 @media(max-width:760px){.hero video{height:470px;object-position:83% top}.hero:after{background:linear-gradient(0deg,#10132c 6%,#10132ccf 37%,transparent 62%)}.motion{top:77px;bottom:auto}}
-.portrait .lids{position:absolute;inset:0;width:100%;height:100%;opacity:0;stroke:none;animation:blink var(--blink) linear infinite;animation-delay:var(--delay)}
-@keyframes blink{0%,95%,98.7%,100%{opacity:0}95.6%,98%{opacity:1}}
-.still .portrait .lids{display:none}
