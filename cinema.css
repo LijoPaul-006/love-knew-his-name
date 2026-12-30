@@ -1,0 +1,13 @@
+.cast{gap:clamp(14px,1.6vw,32px)}
+.cast button{position:relative;flex:0 0 clamp(168px,16.25vw,310px);border-radius:18px;overflow:hidden;text-align:left;background:#181a32}
+.portrait{border:0;border-radius:0;margin:0;background-size:301% 301%}
+.cast button:hover .portrait{transform:scale(1.045)}
+.caption{position:absolute;inset:auto 0 0;padding:26% 9% 8%;background:linear-gradient(transparent,#070922ed);color:white;display:flex;justify-content:space-between;align-items:center}
+.caption:after{content:'↗';font:17px Arial}
+dialog:has(.portrait){padding:0 0 24px;width:min(90vw,404px)}
+dialog:has(.portrait) .close{position:absolute;top:12px;right:12px;background:#0c1226ac;backdrop-filter:blur(8px);width:36px;height:36px;border-radius:50%}
+dialog .portrait{width:100%;margin:0 0 20px}
+dialog:has(.portrait) :is(h2,p,.primary){margin-inline:24px}
+dialog:has(.portrait) p{line-height:1.5}
+dialog:has(.portrait) .primary{font-size:14px;max-width:calc(100% - 48px)}
+@media(max-width:760px){.cast button{flex-basis:min(45vw,215px)}.hero{background-position:center,83% top}}
