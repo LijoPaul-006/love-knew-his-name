@@ -27,6 +27,44 @@ body:not(.still) dialog[open],body:not(.still) .hero>div{animation:enter .55s ea
 body.still .portrait :is(b,em),body.still .portrait:after{display:none}
 body.still .portrait{transition:none;transform:none}
 @media(max-width:760px){.hero video{height:470px;object-position:83% top}.hero:after{background:linear-gradient(0deg,#10132c 6%,#10132ccf 37%,transparent 62%)}.motion{top:77px;bottom:auto}}
+@media(max-width:760px){.hero:after{background:linear-gradient(180deg,transparent 255px,#10132c 470px)}}
 dialog:has(.portrait) .close{position:sticky;float:right;top:12px;right:auto;margin:12px 12px -56px 0;z-index:5;width:44px;height:44px;display:grid;place-items:center;background:#10132cee;color:white;border:1px solid #ffffffba;box-shadow:0 2px 9px #0005;font:30px/1 Arial;padding:0}
 dialog:has(.portrait) .close:hover{background:#442a48}
 dialog:has(.portrait) #panel{display:flow-root;width:100%}
+body:has(dialog[open]){overflow:hidden}
+dialog{overscroll-behavior:contain}
+dialog:not(:has(.portrait)) .close{position:sticky;top:0;z-index:5;background:#10132c;border-radius:50%;width:44px;height:44px;border:1px solid #ffffff80}
+dialog:not(:has(.portrait)){padding:14px 18px 20px}
+dialog:not(:has(.portrait)) h2{padding:6px 0 14px;font-size:28px}
+dialog .entry{padding-right:32px}
+dialog [aria-label="Remove bookmark"]{min-height:44px;min-width:44px;font-size:24px}
+#people .row>div{display:flex;gap:7px;flex:none}
+.circle{width:44px;height:44px;font-size:20px}
+.circle:disabled,.bar button:disabled{opacity:.48;cursor:default}
+#reader{overscroll-behavior:contain;overflow-wrap:anywhere}
+.bar{z-index:2;gap:0;padding-block:calc(6px + env(safe-area-inset-top)) 6px}
+.bar button,article button{min-height:44px;white-space:nowrap}
+.bar button{min-width:40px}
+.bar button:hover,article button:hover{color:#934154}
+.dark .bar button:hover,.dark article button:hover{color:#ffaec7}
+article h2{font-size:clamp(29px,6vw,42px);text-wrap:balance}
+article .row{gap:8px;flex-wrap:wrap}
+article button{white-space:normal}
+article p{scroll-margin-top:76px}
+article input{font-size:max(16px,1em)}
+#story:focus{outline:none}
+.cast button{scroll-snap-align:start}
+.cast button:last-child{scroll-snap-align:end}
+.cast button:focus-visible{outline-offset:-3px}
+@media(max-width:900px){header{gap:10px}nav{gap:10px}.hero .lead{max-width:340px}}
+@media(max-width:760px){.hero .lead{max-width:410px}.bar{padding-inline:5px}.bar button{padding-inline:3px}.bar button:last-of-type{min-width:60px}#people .row{gap:8px}#people h2{font-size:clamp(23px,6.5vw,29px)}.logo{white-space:nowrap}.about img{width:33%}.hero .actions .pill{min-height:48px;padding:10px 14px}.about a{line-height:1.7}.bar button[aria-label="Switch theme"]{font-size:19px}}
+@media(max-width:374px){header .pill{padding:10px;font-size:13px}.logo{font-size:20px}.hero .actions .pill{gap:6px;padding-inline:10px;font-size:13px}.bar button{font-size:13px;min-width:35px}article{padding-inline:17px}article .row{font-size:14px}.about img{float:none;width:48%;display:block;margin:0 auto 24px}}
+@media(prefers-reduced-motion:reduce){.cast button:hover .portrait{transform:none}}
+#reader{overflow-anchor:none}
+.bar button{touch-action:manipulation}
+#reader article p{overflow-wrap:anywhere}
+#reader:not([hidden]){display:flex;flex-direction:column;overflow:hidden}
+.bar{position:relative;flex:none}
+#pages{min-height:0;overflow:auto;overscroll-behavior:contain;overflow-anchor:none;flex:1;outline-offset:-3px}
+#pages:focus-visible{outline:1px solid #dc819b}
+article p{scroll-margin-top:8px}
